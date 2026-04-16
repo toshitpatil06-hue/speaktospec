@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+requests
+groq
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
